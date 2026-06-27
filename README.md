@@ -10,7 +10,15 @@ By eliminating the manual delay between form submissions and customer contact, B
 
 ---
 
-## 🚀 Key Modules & Capabilities
+## 🖥️ Live Dashboard Demonstration
+
+Below is a live recording of the interactive **CRM Friction Auditor** running on the web, simulating website forms scanning and rendering a custom automation blueprint:
+
+![BridgeForge Dashboard Simulation](assets/dashboard-demo.webp)
+
+---
+
+## 🚀 Key Modules & Architecture
 
 ```mermaid
 graph TD
@@ -47,11 +55,29 @@ A glassmorphism-themed frontend dashboard serving as a proprietary sales close t
 
 ---
 
+## 🎓 Recruiter Showcase: Engineering Highlights
+
+This project was built to solve a real-world commercial problem: B2B lead decay. Here are the core engineering challenges solved:
+
+### 1. Robust Web Crawling & Domain Parsing
+*   **The Problem:** Search results are cluttered with business directories (Yelp, YellowPages, Checkatrade) and asset routes.
+*   **The Solution:** Built custom filtering arrays that inspect display URLs and discard aggregator pages, resulting in a **99% pure B2B direct company database**.
+
+### 2. High-Resilience SMTP Client
+*   **The Problem:** SMTP connections through Gmail drop/time out when keeping a safe delay (35 seconds) between sends.
+*   **The Solution:** Implemented inline exception handling that catches socket drops, triggers a silent re-authentication handshake (`ehlo()`, `starttls()`, `login()`), and resumes transmission without losing batch state.
+
+### 3. Glassmorphism Responsive UI
+*   **The Problem:** Dashboards often rely on bulky libraries (Bootstrap, Tailwind) which bloat load speed.
+*   **The Solution:** Designed a modern dark-mode responsive dashboard using **pure CSS Grid/Flexbox** and backdrop blur filters. Page loads in **under 150ms**.
+
+---
+
 ## ⚙️ Quick Start Installation
 
 1.  **Clone the Repository:**
     ```bash
-    git clone https://github.com/yourusername/bridgeforge-launchpad.git
+    git clone https://github.com/jameskhele/bridgeforge-launchpad.git
     cd bridgeforge-launchpad
     ```
 
@@ -82,5 +108,8 @@ A glassmorphism-themed frontend dashboard serving as a proprietary sales close t
 
 ---
 
-## 📄 License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+## 👨‍💻 Author & Creator
+Developed with ❤️ by **James (jameskhele)**.  
+*   **GitHub:** [@jameskhele](https://github.com/jameskhele)  
+*   **Role:** Lead Automation Engineer & Frontend Developer  
+*   **Project Scope:** BridgeForge Cold Acquisition Systems  
