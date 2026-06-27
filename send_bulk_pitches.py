@@ -106,9 +106,10 @@ When a new lead fills out your contact form, they have to wait for a manual emai
 
 We build automated "Speed-to-Lead" systems for contractors. Within 45 seconds of any form submission, the system automatically sends a personalized text back to the customer to start booking, while instantly alerting your team.
 
-It eliminates manual booking friction and captures leads before they go to competitors.
+We actually set up an interactive CRM Friction Auditor. You can run a free, live response latency scan for {biz_name} here to see how it works:
+👉 https://jameskhele.github.io/bridgeforge-launchpad/
 
-If I sent you a quick 2-minute video blueprint of how this would look for {biz_name}, would you be open to taking a look?
+Would you be open to a brief 10-minute Zoom call this week to see a live sandbox demo?
 
 Best,
 {sender_name}
@@ -124,9 +125,10 @@ Most clinics lose thousands of dollars each month from patient no-shows or last-
 
 We build automated "Patient Intake and Reactivation Pipelines". When a patient cancels or needs a reminder, the system automatically texts them to confirm. If they cancel, it immediately texts waitlisted clients in order to backfill the spot in seconds.
 
-It restores billable hours and saves hours of manual phone calls for your front desk.
+We actually set up an interactive Reactivation Auditor. You can run a free, live simulation for {biz_name} here to see how it works:
+👉 https://jameskhele.github.io/bridgeforge-launchpad/
 
-If I sent you a quick 1-page blueprint of how this would plug into your practice, would you be open to taking a look?
+Would you be open to a brief 10-minute Zoom call this week to see a live sandbox demo?
 
 Best,
 {sender_name}
@@ -141,7 +143,10 @@ Most homeowners interested in solar want to check their eligibility and schedule
 
 We build automated "Self-Booking Pipelines" for solar contractors. It lets qualified leads book directly into your calendar via SMS/web in 10 seconds, which increases appointment close rates by up to 28%.
 
-Would you be open to seeing a quick 60-second video of how this plugs into your setup?
+We actually set up an interactive CRM Friction Auditor. You can run a free, live self-booking audit for {biz_name} here to see how it works:
+👉 https://jameskhele.github.io/bridgeforge-launchpad/
+
+Would you be open to a brief 10-minute Zoom call this week to see a live sandbox demo?
 
 Best,
 {sender_name}
@@ -156,9 +161,10 @@ When a new client reaches out, the response time is delayed by manual intake pro
 
 We build custom middleware automation that instantly parses new client queries, runs database conflict checks in 2 seconds, and auto-sends a scheduler link to the client.
 
-It deletes manual data-entry and speeds up onboarding significantly.
+We actually set up an interactive CRM Friction Auditor. You can run a free, live operational scan for {biz_name} here to see how it works:
+👉 https://jameskhele.github.io/bridgeforge-launchpad/
 
-Would you be open to seeing a 1-page blueprint of how we would set this up for {biz_name}?
+Would you be open to a brief 10-minute Zoom call this week to see a live sandbox demo?
 
 Best,
 {sender_name}
